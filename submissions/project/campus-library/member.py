@@ -1,7 +1,15 @@
 class Member:
-    def __init__(self, name, member_id):
+    def __init__(self, name, limit=2):
         self.name = name
-        self.member_id = member_id
+        self.limit = limit
+        self._books = []
 
-    def describe(self):
-        return f"{self.name} ({self.member_id})"
+    @property
+    def books(self):
+        return self._books
+
+    def record(self, item):
+        self._books.append(item)
+
+    def can_borrow(self):
+        return len(self._books) < self.limit
