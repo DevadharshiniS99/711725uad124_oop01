@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:23:47Z",
+  "generated_at": "2026-12-17T08:30:16Z",
   "installation_id": "aa0e069e-3700-46fc-8e7d-0db77db83a12",
   "integrity_flags": [],
-  "log_head_hash": "9b03d396e89abf492cc9aec32a1832c93fec4ed05fb5f5e4435fa6dcdfe8c848",
-  "log_head_seq": 108,
-  "previous_commit": "aa10c8adcb01e1e15ed1684bedaf3926c255218d",
-  "previous_snapshot_hash": "81db11d26e980a85c6de4bfafb01109de1ec36004b3dee85ec19727da2af3462",
+  "log_head_hash": "a036e4e27abcf70e0828161457ca02c360a936b79601dab5da3a542a19f6675f",
+  "log_head_seq": 121,
+  "previous_commit": "d85bb0ca3500cbbfeee53fa6e58072d8b24a54c8",
+  "previous_snapshot_hash": "15de6df553e43dd627bad2c6c0bb396e88673aa338bc0785ead820cf1478ff9f",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "969aac08-ba63-4c05-9ddd-202b77ba01df",
+  "snapshot_id": "af18d836-d02c-40de-bbcb-0f2c233668b2",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-17T07:29:49Z",
         "id": "module_mastered"
+      },
+      {
+        "earned_at": "2026-12-17T08:24:20Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -640,7 +644,7 @@
           },
           {
             "activity_id": "m5-match-dunders",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 6,
               "score": 6
@@ -685,7 +689,7 @@
           },
           {
             "activity_id": "m5-predict-str-repr",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -704,7 +708,10 @@
         ],
         "activities_passed": 12,
         "activities_total": 15,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 8000
+        },
         "module_id": "m5-dunder-methods"
       },
       {
@@ -759,9 +766,12 @@
           },
           {
             "activity_id": "m6-predict-dataclass",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-predict-descriptor",
@@ -812,13 +822,13 @@
             "passed": false
           }
         ],
-        "activities_passed": 0,
+        "activities_passed": 1,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 397
+    "xp_total": 412
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
